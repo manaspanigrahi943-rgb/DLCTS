@@ -567,11 +567,13 @@ The selected nodes cannot be connected using currently open corridors. Change th
 ## Intended Use
 
 This project demonstrates how a logistics control tower can connect network visibility, stock endurance, compartment accountability, disruption response, controlled user access, human approval, and auditable operational events in one responsive web application.
+
 This capstone project is developed at DS lab, CSE, PMEC Berhampur by:
 1.  ANSUMAN PADHY        |     Regd No.: 2501109031 
 2.  ANIKET MISHRA        |     Regd No.: 2501109029 
 3.  MANAS PANIGRAHI      |     Regd No.: 2501109070 
 4.  ABHIPSA MISHRA       |     Regd No.: 2501109023 
 5.  PALLABI SENGUPTA     |     Regd No.: 2501109082
+
 Under the guidance of: 
 Dr. Niranjan Panigrahi, Mrs. Rashmi Rani Panda
